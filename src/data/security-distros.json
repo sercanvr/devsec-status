@@ -18,13 +18,13 @@
       "totalStars": 7853
     },
     "momentum": {
-      "newReposLast30Days": 1,
+      "newReposLast30Days": 0,
       "topStarredNewRepo": {
         "name": "Epsilon0xCell/commando-vm",
         "stars": 1
       }
     },
-    "lastUpdated": "2026-11-28T19:51:41.734Z",
+    "lastUpdated": "2026-11-29T06:16:13.824Z",
     "contributors": [
       {
         "login": "mandiant",
@@ -53,13 +53,13 @@
       "totalStars": 5805
     },
     "momentum": {
-      "newReposLast30Days": 11,
+      "newReposLast30Days": 10,
       "topStarredNewRepo": {
         "name": "sphinxlogic/metasploitable3",
         "stars": 0
       }
     },
-    "lastUpdated": "2026-11-28T19:51:47.941Z",
+    "lastUpdated": "2026-11-29T06:16:20.108Z",
     "contributors": [
       {
         "login": "rapid7",
@@ -84,7 +84,7 @@
       "latestVersion": "3/main"
     },
     "popularity": {
-      "totalRepos": 721,
+      "totalRepos": 723,
       "totalStars": 5015
     },
     "momentum": {
@@ -94,7 +94,7 @@
         "stars": 1
       }
     },
-    "lastUpdated": "2026-11-28T19:51:54.058Z",
+    "lastUpdated": "2026-11-29T06:16:26.424Z",
     "contributors": [
       {
         "login": "Security-Onion-Solutions",
@@ -129,7 +129,7 @@
         "stars": 0
       }
     },
-    "lastUpdated": "2026-11-28T19:51:59.568Z",
+    "lastUpdated": "2026-11-29T06:16:31.846Z",
     "contributors": [
       {
         "login": "Cyb3rWard0g",
@@ -154,17 +154,17 @@
       "latestVersion": "master"
     },
     "popularity": {
-      "totalRepos": 495,
+      "totalRepos": 500,
       "totalStars": 3580
     },
     "momentum": {
-      "newReposLast30Days": 25,
+      "newReposLast30Days": 30,
       "topStarredNewRepo": {
         "name": "xozan845-ctrl/termux-fastfetch-rotator",
         "stars": 2
       }
     },
-    "lastUpdated": "2026-11-28T19:52:05.700Z",
+    "lastUpdated": "2026-11-29T06:16:38.131Z",
     "contributors": [
       {
         "login": "BlackArch",
@@ -190,16 +190,16 @@
     },
     "popularity": {
       "totalRepos": 118,
-      "totalStars": 3138
+      "totalStars": 3141
     },
     "momentum": {
-      "newReposLast30Days": 5,
+      "newReposLast30Days": 4,
       "topStarredNewRepo": {
         "name": "lucasschimmel/anatoly",
         "stars": 2
       }
     },
-    "lastUpdated": "2026-11-28T19:52:11.643Z",
+    "lastUpdated": "2026-11-29T06:16:44.174Z",
     "contributors": [
       {
         "login": "ThePorgs",
@@ -231,7 +231,7 @@
       "newReposLast30Days": 0,
       "topStarredNewRepo": null
     },
-    "lastUpdated": "2026-11-28T19:52:17.694Z",
+    "lastUpdated": "2026-11-29T06:16:50.223Z",
     "contributors": [
       {
         "login": "teamdfir",
@@ -266,7 +266,7 @@
         "stars": 2
       }
     },
-    "lastUpdated": "2026-11-28T19:52:23.914Z",
+    "lastUpdated": "2026-11-29T06:16:56.579Z",
     "contributors": [
       {
         "login": "Athena-OS",
