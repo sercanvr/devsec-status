@@ -13,17 +13,17 @@
       "latestVersion": "C23 (ISO/IEC 9899)"
     },
     "popularity": {
-      "totalRepos": 4533361,
-      "totalStars": 257143
+      "totalRepos": 4535035,
+      "totalStars": 257197
     },
     "momentum": {
-      "newReposLast30Days": 97083,
+      "newReposLast30Days": 99012,
       "topStarredNewRepo": {
         "name": "AFK-surf/xnulinux",
-        "stars": 5646
+        "stars": 5698
       }
     },
-    "lastUpdated": "2026-12-05T06:30:02.353Z",
+    "lastUpdated": "2026-12-05T19:58:49.113Z",
     "contributors": [
       {
         "login": "torvalds",
@@ -59,17 +59,17 @@
       "latestVersion": "v1.24.0"
     },
     "popularity": {
-      "totalRepos": 2653731,
-      "totalStars": 139474
+      "totalRepos": 2655022,
+      "totalStars": 139497
     },
     "momentum": {
-      "newReposLast30Days": 63279,
+      "newReposLast30Days": 64761,
       "topStarredNewRepo": {
         "name": "HolyArrs/HolyArrs",
-        "stars": 3308
+        "stars": 3362
       }
     },
-    "lastUpdated": "2026-12-05T06:30:08.891Z",
+    "lastUpdated": "2026-12-05T19:58:55.766Z",
     "contributors": [
       {
         "login": "rsc",
@@ -111,17 +111,17 @@
       "latestVersion": "v1.85.0"
     },
     "popularity": {
-      "totalRepos": 1562760,
-      "totalStars": 122347
+      "totalRepos": 1565162,
+      "totalStars": 122387
     },
     "momentum": {
-      "newReposLast30Days": 102714,
+      "newReposLast30Days": 105141,
       "topStarredNewRepo": {
         "name": "erkamyaman/rust-anything",
-        "stars": 14108
+        "stars": 14353
       }
     },
-    "lastUpdated": "2026-12-05T06:30:14.957Z",
+    "lastUpdated": "2026-12-05T19:59:01.884Z",
     "contributors": [
       {
         "login": "bors",
@@ -163,17 +163,17 @@
       "latestVersion": "v5.7.3"
     },
     "popularity": {
-      "totalRepos": 20457255,
-      "totalStars": 111997
+      "totalRepos": 20474371,
+      "totalStars": 111998
     },
     "momentum": {
-      "newReposLast30Days": 916696,
+      "newReposLast30Days": 935850,
       "topStarredNewRepo": {
         "name": "pithings/unkernel",
-        "stars": 6356
+        "stars": 6467
       }
     },
-    "lastUpdated": "2026-12-05T06:30:21.430Z",
+    "lastUpdated": "2026-12-05T19:59:08.182Z",
     "contributors": [
       {
         "login": "ahejlsberg",
@@ -215,17 +215,17 @@
       "latestVersion": "v3.13.2"
     },
     "popularity": {
-      "totalRepos": 37192446,
-      "totalStars": 77939
+      "totalRepos": 37226898,
+      "totalStars": 77959
     },
     "momentum": {
-      "newReposLast30Days": 1605180,
+      "newReposLast30Days": 1642053,
       "topStarredNewRepo": {
         "name": "Hut-hzf/ung220z-tool",
-        "stars": 7298
+        "stars": 7361
       }
     },
-    "lastUpdated": "2026-12-05T06:30:27.756Z",
+    "lastUpdated": "2026-12-05T19:59:14.576Z",
     "contributors": [
       {
         "login": "gvanrossum",
@@ -267,17 +267,17 @@
       "latestVersion": "v6.0.3"
     },
     "popularity": {
-      "totalRepos": 1795625,
-      "totalStars": 70672
+      "totalRepos": 1796528,
+      "totalStars": 70676
     },
     "momentum": {
-      "newReposLast30Days": 48603,
+      "newReposLast30Days": 49583,
       "topStarredNewRepo": {
         "name": "huami1314/GestaltX",
-        "stars": 9323
+        "stars": 9345
       }
     },
-    "lastUpdated": "2026-12-05T06:30:33.935Z",
+    "lastUpdated": "2026-12-05T19:59:20.983Z",
     "contributors": [
       {
         "login": "swift-ci",
@@ -319,17 +319,17 @@
       "latestVersion": "v2.1.10"
     },
     "popularity": {
-      "totalRepos": 2567064,
-      "totalStars": 53763
+      "totalRepos": 2569519,
+      "totalStars": 53761
     },
     "momentum": {
-      "newReposLast30Days": 114382,
+      "newReposLast30Days": 117083,
       "topStarredNewRepo": {
         "name": "Eynnzerr/TelemetryCleaner",
-        "stars": 5728
+        "stars": 5811
       }
     },
-    "lastUpdated": "2026-12-05T06:30:40.120Z",
+    "lastUpdated": "2026-12-05T19:59:27.355Z",
     "contributors": [
       {
         "login": "udalov",
@@ -371,17 +371,17 @@
       "latestVersion": "v0.13.0"
     },
     "popularity": {
-      "totalRepos": 42310,
-      "totalStars": 43565
+      "totalRepos": 42341,
+      "totalStars": 43573
     },
     "momentum": {
-      "newReposLast30Days": 2076,
+      "newReposLast30Days": 2112,
       "topStarredNewRepo": {
         "name": "justrach/nanoattention",
-        "stars": 132
+        "stars": 177
       }
     },
-    "lastUpdated": "2026-12-05T06:30:46.255Z",
+    "lastUpdated": "2026-12-05T19:59:33.860Z",
     "contributors": [
       {
         "login": "andrewrk",
@@ -423,17 +423,17 @@
       "latestVersion": "C++23 Standard"
     },
     "popularity": {
-      "totalRepos": 7429120,
-      "totalStars": 41714
+      "totalRepos": 7431690,
+      "totalStars": 41719
     },
     "momentum": {
-      "newReposLast30Days": 143198,
+      "newReposLast30Days": 146152,
       "topStarredNewRepo": {
         "name": "krisgfx9/Wireless-Device-Battery-Monitor",
-        "stars": 6265
+        "stars": 6305
       }
     },
-    "lastUpdated": "2026-12-05T06:30:52.339Z",
+    "lastUpdated": "2026-12-05T19:59:40.158Z",
     "contributors": [
       {
         "login": "lattner",
@@ -475,17 +475,17 @@
       "latestVersion": "v8.4.4"
     },
     "popularity": {
-      "totalRepos": 6567603,
+      "totalRepos": 6568765,
       "totalStars": 41888
     },
     "momentum": {
-      "newReposLast30Days": 99848,
+      "newReposLast30Days": 101485,
       "topStarredNewRepo": {
         "name": "serveroshq/panel",
         "stars": 1340
       }
     },
-    "lastUpdated": "2026-12-05T06:30:58.747Z",
+    "lastUpdated": "2026-12-05T19:59:46.706Z",
     "contributors": [
       {
         "login": "dstogov",
@@ -527,17 +527,17 @@
       "latestVersion": "v1.18.0"
     },
     "popularity": {
-      "totalRepos": 134618,
-      "totalStars": 26854
+      "totalRepos": 134651,
+      "totalStars": 26853
     },
     "momentum": {
-      "newReposLast30Days": 1420,
+      "newReposLast30Days": 1445,
       "topStarredNewRepo": {
         "name": "elixir-hls/elixir-hls",
-        "stars": 86
+        "stars": 87
       }
     },
-    "lastUpdated": "2026-12-05T06:31:05.189Z",
+    "lastUpdated": "2026-12-05T19:59:52.971Z",
     "contributors": [
       {
         "login": "josevalim",
@@ -579,17 +579,17 @@
       "latestVersion": "ES2026"
     },
     "popularity": {
-      "totalRepos": 49638694,
-      "totalStars": 25357
+      "totalRepos": 49658254,
+      "totalStars": 25356
     },
     "momentum": {
-      "newReposLast30Days": 1110347,
+      "newReposLast30Days": 1133388,
       "topStarredNewRepo": {
         "name": "ersinkoc/phonebox",
-        "stars": 12085
+        "stars": 12385
       }
     },
-    "lastUpdated": "2026-12-05T06:31:11.291Z",
+    "lastUpdated": "2026-12-05T19:59:59.232Z",
     "contributors": [
       {
         "login": "backes",
@@ -631,17 +631,17 @@
       "latestVersion": "v3.4.2"
     },
     "popularity": {
-      "totalRepos": 2975528,
-      "totalStars": 23896
+      "totalRepos": 2975639,
+      "totalStars": 23898
     },
     "momentum": {
-      "newReposLast30Days": 10842,
+      "newReposLast30Days": 11048,
       "topStarredNewRepo": {
         "name": "royalpriest/helpdesk",
-        "stars": 89
+        "stars": 90
       }
     },
-    "lastUpdated": "2026-12-05T06:31:17.463Z",
+    "lastUpdated": "2026-12-05T20:00:05.850Z",
     "contributors": [
       {
         "login": "nobu",
@@ -683,17 +683,17 @@
       "latestVersion": "Java 23 (JDK 23)"
     },
     "popularity": {
-      "totalRepos": 22219608,
-      "totalStars": 23602
+      "totalRepos": 22223614,
+      "totalStars": 23605
     },
     "momentum": {
-      "newReposLast30Days": 270175,
+      "newReposLast30Days": 275319,
       "topStarredNewRepo": {
         "name": "Taku-OS/taku-os",
-        "stars": 514
+        "stars": 594
       }
     },
-    "lastUpdated": "2026-12-05T06:31:23.836Z",
+    "lastUpdated": "2026-12-05T20:00:12.551Z",
     "contributors": [
       {
         "login": "shipilev",
@@ -735,17 +735,17 @@
       "latestVersion": "C# 13 (.NET 9)"
     },
     "popularity": {
-      "totalRepos": 7954360,
-      "totalStars": 20808
+      "totalRepos": 7956283,
+      "totalStars": 20807
     },
     "momentum": {
-      "newReposLast30Days": 137800,
+      "newReposLast30Days": 140312,
       "topStarredNewRepo": {
         "name": "jhaizhou-ops/S2Arm",
-        "stars": 4350
+        "stars": 4425
       }
     },
-    "lastUpdated": "2026-12-05T06:31:30.157Z",
+    "lastUpdated": "2026-12-05T20:00:19.481Z",
     "contributors": [
       {
         "login": "dotnet",
@@ -769,17 +769,17 @@
       "latestVersion": "v3.7.0"
     },
     "popularity": {
-      "totalRepos": 2249356,
-      "totalStars": 11375
+      "totalRepos": 2250416,
+      "totalStars": 11373
     },
     "momentum": {
-      "newReposLast30Days": 60890,
+      "newReposLast30Days": 62121,
       "topStarredNewRepo": {
         "name": "hsuehly/xiaoyu",
-        "stars": 701
+        "stars": 703
       }
     },
-    "lastUpdated": "2026-12-05T06:31:36.422Z",
+    "lastUpdated": "2026-12-05T20:00:26.368Z",
     "contributors": [
       {
         "login": "dart-lang",
@@ -803,17 +803,17 @@
       "latestVersion": "v5.4.7"
     },
     "popularity": {
-      "totalRepos": 798084,
-      "totalStars": 10498
+      "totalRepos": 798621,
+      "totalStars": 10500
     },
     "momentum": {
-      "newReposLast30Days": 28221,
+      "newReposLast30Days": 28829,
       "topStarredNewRepo": {
         "name": "Malick-Tammal/chroma.nvim",
         "stars": 89
       }
     },
-    "lastUpdated": "2026-12-05T06:31:42.569Z",
+    "lastUpdated": "2026-12-05T20:00:32.950Z",
     "contributors": [
       {
         "login": "lua",
@@ -837,17 +837,17 @@
       "latestVersion": "v3.6.3"
     },
     "popularity": {
-      "totalRepos": 261978,
+      "totalRepos": 261990,
       "totalStars": 6347
     },
     "momentum": {
-      "newReposLast30Days": 1251,
+      "newReposLast30Days": 1265,
       "topStarredNewRepo": {
         "name": "ghostdogpr/wiremap",
-        "stars": 21
+        "stars": 25
       }
     },
-    "lastUpdated": "2026-12-05T06:31:48.861Z",
+    "lastUpdated": "2026-12-05T20:00:39.704Z",
     "contributors": [
       {
         "login": "scala",
@@ -871,17 +871,17 @@
       "latestVersion": "GHC 9.10"
     },
     "popularity": {
-      "totalRepos": 166095,
+      "totalRepos": 166111,
       "totalStars": 3289
     },
     "momentum": {
-      "newReposLast30Days": 1233,
+      "newReposLast30Days": 1250,
       "topStarredNewRepo": {
         "name": "igbanam/hledger-cal",
         "stars": 7
       }
     },
-    "lastUpdated": "2026-12-05T06:31:55.359Z",
+    "lastUpdated": "2026-12-05T20:00:46.264Z",
     "contributors": [
       {
         "login": "ghc",
@@ -905,17 +905,17 @@
       "latestVersion": "v5.40.0"
     },
     "popularity": {
-      "totalRepos": 189635,
+      "totalRepos": 189643,
       "totalStars": 2368
     },
     "momentum": {
-      "newReposLast30Days": 733,
+      "newReposLast30Days": 744,
       "topStarredNewRepo": {
         "name": "wizseh/terminal-realms",
         "stars": 24
       }
     },
-    "lastUpdated": "2026-12-05T06:32:01.638Z",
+    "lastUpdated": "2026-12-05T20:00:52.892Z",
     "contributors": [
       {
         "login": "Perl",
@@ -949,7 +949,7 @@
         "stars": 1091
       }
     },
-    "lastUpdated": "2026-12-05T06:32:06.593Z",
+    "lastUpdated": "2026-12-05T20:00:57.906Z",
     "contributors": [
       {
         "login": "jaalto",
@@ -991,17 +991,17 @@
       "latestVersion": "v4.4.2"
     },
     "popularity": {
-      "totalRepos": 1165524,
+      "totalRepos": 1165903,
       "totalStars": 163
     },
     "momentum": {
-      "newReposLast30Days": 15190,
+      "newReposLast30Days": 15590,
       "topStarredNewRepo": {
         "name": "Athospd/targetfy",
         "stars": 16
       }
     },
-    "lastUpdated": "2026-12-05T06:32:12.986Z",
+    "lastUpdated": "2026-12-05T20:01:04.575Z",
     "contributors": [
       {
         "login": "r-devel",
@@ -1025,17 +1025,17 @@
       "latestVersion": "Objective-C 2.0"
     },
     "popularity": {
-      "totalRepos": 544608,
+      "totalRepos": 544626,
       "totalStars": 503
     },
     "momentum": {
-      "newReposLast30Days": 2390,
+      "newReposLast30Days": 2425,
       "topStarredNewRepo": {
         "name": "kolbicz/WQFiles",
-        "stars": 1544
+        "stars": 1561
       }
     },
-    "lastUpdated": "2026-12-05T06:32:19.250Z",
+    "lastUpdated": "2026-12-05T20:01:10.990Z",
     "contributors": [
       {
         "login": "apple-oss-distributions",
@@ -1060,17 +1060,17 @@
       "latestVersion": "v1.11.3"
     },
     "popularity": {
-      "totalRepos": 97073,
-      "totalStars": 49322
+      "totalRepos": 97087,
+      "totalStars": 49325
     },
     "momentum": {
-      "newReposLast30Days": 1351,
+      "newReposLast30Days": 1372,
       "topStarredNewRepo": {
         "name": "JuliaLang/DocBrowser.jl",
         "stars": 17
       }
     },
-    "lastUpdated": "2026-12-05T06:32:25.382Z",
+    "lastUpdated": "2026-12-05T20:01:17.610Z",
     "contributors": [
       {
         "login": "vtjnash",
@@ -1107,17 +1107,17 @@
       "latestVersion": "OTP 27.2"
     },
     "popularity": {
-      "totalRepos": 34539,
-      "totalStars": 12374
+      "totalRepos": 34540,
+      "totalStars": 12377
     },
     "momentum": {
-      "newReposLast30Days": 193,
+      "newReposLast30Days": 196,
       "topStarredNewRepo": {
         "name": "benoitc/unkernel_beam",
         "stars": 68
       }
     },
-    "lastUpdated": "2026-12-05T06:32:31.837Z",
+    "lastUpdated": "2026-12-05T20:01:24.473Z",
     "contributors": [
       {
         "login": "josevalim",
@@ -1154,17 +1154,17 @@
       "latestVersion": "v1.12.0"
     },
     "popularity": {
-      "totalRepos": 98182,
+      "totalRepos": 98189,
       "totalStars": 10995
     },
     "momentum": {
-      "newReposLast30Days": 530,
+      "newReposLast30Days": 542,
       "topStarredNewRepo": {
         "name": "conao3/lean-leanfran",
         "stars": 56
       }
     },
-    "lastUpdated": "2026-12-05T06:32:38.133Z",
+    "lastUpdated": "2026-12-05T20:01:31.035Z",
     "contributors": [
       {
         "login": "richhickey",
@@ -1201,17 +1201,17 @@
       "latestVersion": "v9.0"
     },
     "popularity": {
-      "totalRepos": 35811,
-      "totalStars": 4357
+      "totalRepos": 35813,
+      "totalStars": 4359
     },
     "momentum": {
-      "newReposLast30Days": 450,
+      "newReposLast30Days": 456,
       "topStarredNewRepo": {
         "name": "paq/csff",
         "stars": 19
       }
     },
-    "lastUpdated": "2026-12-05T06:32:44.488Z",
+    "lastUpdated": "2026-12-05T20:01:37.793Z",
     "contributors": [
       {
         "login": "dsyme",
@@ -1248,17 +1248,17 @@
       "latestVersion": "v0.8.28"
     },
     "popularity": {
-      "totalRepos": 302711,
+      "totalRepos": 302736,
       "totalStars": 25786
     },
     "momentum": {
-      "newReposLast30Days": 3723,
+      "newReposLast30Days": 3800,
       "topStarredNewRepo": {
         "name": "Argus-Protocol-IO/argus-protocol-contracts",
-        "stars": 141
+        "stars": 174
       }
     },
-    "lastUpdated": "2026-12-05T06:32:50.838Z",
+    "lastUpdated": "2026-12-05T20:01:44.815Z",
     "contributors": [
       {
         "login": "chriseth",
