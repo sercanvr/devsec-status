@@ -14,17 +14,17 @@
       "latestVersion": "v2.6.0"
     },
     "popularity": {
-      "totalRepos": 269939,
-      "totalStars": 105995
+      "totalRepos": 270286,
+      "totalStars": 106021
     },
     "momentum": {
-      "newReposLast30Days": 10259,
+      "newReposLast30Days": 10556,
       "topStarredNewRepo": {
         "name": "logitcai/tinybrain",
         "stars": 613
       }
     },
-    "lastUpdated": "2026-12-06T06:26:13.745Z",
+    "lastUpdated": "2026-12-06T20:08:18.736Z",
     "contributors": [
       {
         "login": "soumith",
@@ -61,17 +61,17 @@
       "latestVersion": "v2.18.0"
     },
     "popularity": {
-      "totalRepos": 220843,
-      "totalStars": 201407
+      "totalRepos": 220905,
+      "totalStars": 201428
     },
     "momentum": {
-      "newReposLast30Days": 2462,
+      "newReposLast30Days": 2509,
       "topStarredNewRepo": {
         "name": "CristianHilerio25/spam-mail-detector-ml",
         "stars": 164
       }
     },
-    "lastUpdated": "2026-12-06T06:26:20.013Z",
+    "lastUpdated": "2026-12-06T20:08:24.931Z",
     "contributors": [
       {
         "login": "jeffdean",
@@ -108,17 +108,17 @@
       "latestVersion": "v4.48.1"
     },
     "popularity": {
-      "totalRepos": 129647,
-      "totalStars": 169670
+      "totalRepos": 129802,
+      "totalStars": 169695
     },
     "momentum": {
-      "newReposLast30Days": 5204,
+      "newReposLast30Days": 5348,
       "topStarredNewRepo": {
         "name": "luka0x12/Lyra",
-        "stars": 1657
+        "stars": 1708
       }
     },
-    "lastUpdated": "2026-12-06T06:26:26.045Z",
+    "lastUpdated": "2026-12-06T20:08:31.169Z",
     "contributors": [
       {
         "login": "LysandreJik",
@@ -155,17 +155,17 @@
       "latestVersion": "b4525"
     },
     "popularity": {
-      "totalRepos": 13088,
-      "totalStars": 137731
+      "totalRepos": 13154,
+      "totalStars": 137912
     },
     "momentum": {
-      "newReposLast30Days": 1854,
+      "newReposLast30Days": 1913,
       "topStarredNewRepo": {
         "name": "huawei-csl/MACaQ",
         "stars": 429
       }
     },
-    "lastUpdated": "2026-12-06T06:26:32.489Z",
+    "lastUpdated": "2026-12-06T20:08:38.865Z",
     "contributors": [
       {
         "login": "ggerganov",
@@ -202,17 +202,17 @@
       "latestVersion": "v2.1"
     },
     "popularity": {
-      "totalRepos": 18943,
-      "totalStars": 73616
+      "totalRepos": 18955,
+      "totalStars": 73615
     },
     "momentum": {
-      "newReposLast30Days": 384,
+      "newReposLast30Days": 394,
       "topStarredNewRepo": {
         "name": "alexturkey/VideoTurko",
-        "stars": 327
+        "stars": 336
       }
     },
-    "lastUpdated": "2026-12-06T06:26:38.922Z",
+    "lastUpdated": "2026-12-06T20:08:45.299Z",
     "contributors": [
       {
         "login": "rromb",
@@ -249,17 +249,17 @@
       "latestVersion": "v1.6.1"
     },
     "popularity": {
-      "totalRepos": 133041,
-      "totalStars": 68498
+      "totalRepos": 133293,
+      "totalStars": 68505
     },
     "momentum": {
-      "newReposLast30Days": 7720,
+      "newReposLast30Days": 7911,
       "topStarredNewRepo": {
         "name": "farhanshn/perceptron-from-scratch",
         "stars": 59
       }
     },
-    "lastUpdated": "2026-12-06T06:26:45.216Z",
+    "lastUpdated": "2026-12-06T20:08:51.857Z",
     "contributors": [
       {
         "login": "ogrisel",
@@ -296,17 +296,17 @@
       "latestVersion": "v3.8.0"
     },
     "popularity": {
-      "totalRepos": 97090,
-      "totalStars": 64462
+      "totalRepos": 97128,
+      "totalStars": 64465
     },
     "momentum": {
-      "newReposLast30Days": 1408,
+      "newReposLast30Days": 1443,
       "topStarredNewRepo": {
-        "name": "cosimo-curri/ecg-arrhythmia-image-classification",
-        "stars": 6
+        "name": "borealisalastor-byte/ai-vision-lab",
+        "stars": 22
       }
     },
-    "lastUpdated": "2026-12-06T06:26:52.071Z",
+    "lastUpdated": "2026-12-06T20:08:58.153Z",
     "contributors": [
       {
         "login": "fchollet",
@@ -343,17 +343,17 @@
       "latestVersion": "v0.4.38"
     },
     "popularity": {
-      "totalRepos": 31141,
-      "totalStars": 36729
+      "totalRepos": 31159,
+      "totalStars": 36730
     },
     "momentum": {
-      "newReposLast30Days": 690,
+      "newReposLast30Days": 712,
       "topStarredNewRepo": {
         "name": "Vaibhaav-Tiwari/deepseek-v3-jax",
         "stars": 287
       }
     },
-    "lastUpdated": "2026-12-06T06:26:58.418Z",
+    "lastUpdated": "2026-12-06T20:09:04.441Z",
     "contributors": [
       {
         "login": "mattjj",
@@ -390,17 +390,17 @@
       "latestVersion": "v0.7.0"
     },
     "popularity": {
-      "totalRepos": 19211,
-      "totalStars": 98283
+      "totalRepos": 19271,
+      "totalStars": 98325
     },
     "momentum": {
-      "newReposLast30Days": 1944,
+      "newReposLast30Days": 2003,
       "topStarredNewRepo": {
         "name": "huawei-csl/MACaQ",
         "stars": 429
       }
     },
-    "lastUpdated": "2026-12-06T06:27:04.717Z",
+    "lastUpdated": "2026-12-06T20:09:10.753Z",
     "contributors": [
       {
         "login": "WoosukKwon",
@@ -437,17 +437,17 @@
       "latestVersion": "v20231117"
     },
     "popularity": {
-      "totalRepos": 78585,
-      "totalStars": 114274
+      "totalRepos": 78774,
+      "totalStars": 114339
     },
     "momentum": {
-      "newReposLast30Days": 6022,
+      "newReposLast30Days": 6197,
       "topStarredNewRepo": {
         "name": "FrigadeHQ/yogurt",
-        "stars": 4241
+        "stars": 4270
       }
     },
-    "lastUpdated": "2026-12-06T06:27:10.963Z",
+    "lastUpdated": "2026-12-06T20:09:16.868Z",
     "contributors": [
       {
         "login": "jongwook",
@@ -484,17 +484,17 @@
       "latestVersion": "v0.12.14"
     },
     "popularity": {
-      "totalRepos": 7405,
-      "totalStars": 53155
+      "totalRepos": 7413,
+      "totalStars": 53168
     },
     "momentum": {
-      "newReposLast30Days": 281,
+      "newReposLast30Days": 288,
       "topStarredNewRepo": {
         "name": "hyeonsang010716/OpenDocKit",
-        "stars": 72
+        "stars": 73
       }
     },
-    "lastUpdated": "2026-12-06T06:27:17.352Z",
+    "lastUpdated": "2026-12-06T20:09:23.250Z",
     "contributors": [
       {
         "login": "jerryjliu",
@@ -531,17 +531,17 @@
       "latestVersion": "v1.17.0"
     },
     "popularity": {
-      "totalRepos": 26134,
-      "totalStars": 21815
+      "totalRepos": 26209,
+      "totalStars": 21820
     },
     "momentum": {
-      "newReposLast30Days": 2976,
+      "newReposLast30Days": 3044,
       "topStarredNewRepo": {
         "name": "n4ze3m/tiny-voca",
-        "stars": 992
+        "stars": 994
       }
     },
-    "lastUpdated": "2026-12-06T06:27:23.492Z",
+    "lastUpdated": "2026-12-06T20:09:29.365Z",
     "contributors": [
       {
         "login": "danking",
