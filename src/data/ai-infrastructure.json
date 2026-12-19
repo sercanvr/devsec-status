@@ -14,17 +14,17 @@
       "latestVersion": "v2.6.0"
     },
     "popularity": {
-      "totalRepos": 277004,
-      "totalStars": 106154
+      "totalRepos": 277078,
+      "totalStars": 106155
     },
     "momentum": {
-      "newReposLast30Days": 12122,
+      "newReposLast30Days": 11839,
       "topStarredNewRepo": {
         "name": "ACE-Music/ACE-Music-V1-Flash",
-        "stars": 4623
+        "stars": 4870
       }
     },
-    "lastUpdated": "2026-12-18T21:50:58.954Z",
+    "lastUpdated": "2026-12-19T04:25:27.839Z",
     "contributors": [
       {
         "login": "soumith",
@@ -61,17 +61,17 @@
       "latestVersion": "v2.18.0"
     },
     "popularity": {
-      "totalRepos": 222332,
-      "totalStars": 200253
+      "totalRepos": 222345,
+      "totalStars": 200247
     },
     "momentum": {
-      "newReposLast30Days": 2759,
+      "newReposLast30Days": 2683,
       "topStarredNewRepo": {
         "name": "zhushen12580/tangshi-gpt",
-        "stars": 179
+        "stars": 181
       }
     },
-    "lastUpdated": "2026-12-18T21:51:05.329Z",
+    "lastUpdated": "2026-12-19T04:25:34.081Z",
     "contributors": [
       {
         "login": "jeffdean",
@@ -108,17 +108,17 @@
       "latestVersion": "v4.48.1"
     },
     "popularity": {
-      "totalRepos": 132658,
-      "totalStars": 170011
+      "totalRepos": 132691,
+      "totalStars": 169989
     },
     "momentum": {
-      "newReposLast30Days": 6043,
+      "newReposLast30Days": 5886,
       "topStarredNewRepo": {
         "name": "luka0x12/Lyra",
         "stars": 2031
       }
     },
-    "lastUpdated": "2026-12-18T21:51:11.791Z",
+    "lastUpdated": "2026-12-19T04:25:40.434Z",
     "contributors": [
       {
         "login": "LysandreJik",
@@ -155,17 +155,17 @@
       "latestVersion": "b4525"
     },
     "popularity": {
-      "totalRepos": 14319,
-      "totalStars": 139752
+      "totalRepos": 14337,
+      "totalStars": 139787
     },
     "momentum": {
-      "newReposLast30Days": 2405,
+      "newReposLast30Days": 2365,
       "topStarredNewRepo": {
         "name": "RitOnchain/awesome-free-fable",
-        "stars": 450
+        "stars": 469
       }
     },
-    "lastUpdated": "2026-12-18T21:51:18.534Z",
+    "lastUpdated": "2026-12-19T04:25:46.988Z",
     "contributors": [
       {
         "login": "ggerganov",
@@ -202,17 +202,17 @@
       "latestVersion": "v2.1"
     },
     "popularity": {
-      "totalRepos": 19074,
-      "totalStars": 73621
+      "totalRepos": 19073,
+      "totalStars": 73620
     },
     "momentum": {
-      "newReposLast30Days": 396,
+      "newReposLast30Days": 388,
       "topStarredNewRepo": {
-        "name": "alexturkey/VideoTurko",
-        "stars": 362
+        "name": "wahidmukhtar76/stable-diffusion-guide",
+        "stars": 118
       }
     },
-    "lastUpdated": "2026-12-18T21:51:25.063Z",
+    "lastUpdated": "2026-12-19T04:25:53.423Z",
     "contributors": [
       {
         "login": "rromb",
@@ -249,17 +249,17 @@
       "latestVersion": "v1.6.1"
     },
     "popularity": {
-      "totalRepos": 138996,
-      "totalStars": 68582
+      "totalRepos": 139046,
+      "totalStars": 68583
     },
     "momentum": {
-      "newReposLast30Days": 9429,
+      "newReposLast30Days": 9208,
       "topStarredNewRepo": {
         "name": "dmoliveira/scikit-learn-in-rust",
         "stars": 106
       }
     },
-    "lastUpdated": "2026-12-18T21:51:31.543Z",
+    "lastUpdated": "2026-12-19T04:25:59.724Z",
     "contributors": [
       {
         "login": "ogrisel",
@@ -296,17 +296,17 @@
       "latestVersion": "v3.8.0"
     },
     "popularity": {
-      "totalRepos": 98060,
+      "totalRepos": 98067,
       "totalStars": 64495
     },
     "momentum": {
-      "newReposLast30Days": 1595,
+      "newReposLast30Days": 1544,
       "topStarredNewRepo": {
         "name": "0xPayne/mlp3ds",
-        "stars": 8
+        "stars": 9
       }
     },
-    "lastUpdated": "2026-12-18T21:51:38.189Z",
+    "lastUpdated": "2026-12-19T04:26:06.033Z",
     "contributors": [
       {
         "login": "fchollet",
@@ -343,17 +343,17 @@
       "latestVersion": "v0.4.38"
     },
     "popularity": {
-      "totalRepos": 31375,
-      "totalStars": 36808
+      "totalRepos": 31372,
+      "totalStars": 36805
     },
     "momentum": {
-      "newReposLast30Days": 767,
+      "newReposLast30Days": 746,
       "topStarredNewRepo": {
-        "name": "UCSC-VLAA/OpenEmbed",
-        "stars": 69
+        "name": "JaxeMaster/Jaxe",
+        "stars": 70
       }
     },
-    "lastUpdated": "2026-12-18T21:51:44.791Z",
+    "lastUpdated": "2026-12-19T04:26:12.401Z",
     "contributors": [
       {
         "login": "mattjj",
@@ -390,17 +390,17 @@
       "latestVersion": "v0.7.0"
     },
     "popularity": {
-      "totalRepos": 20326,
-      "totalStars": 99115
+      "totalRepos": 20344,
+      "totalStars": 99120
     },
     "momentum": {
-      "newReposLast30Days": 2319,
+      "newReposLast30Days": 2278,
       "topStarredNewRepo": {
         "name": "ACE-Music/ACE-Music-V1-Flash",
-        "stars": 4623
+        "stars": 4870
       }
     },
-    "lastUpdated": "2026-12-18T21:51:51.125Z",
+    "lastUpdated": "2026-12-19T04:26:18.794Z",
     "contributors": [
       {
         "login": "WoosukKwon",
@@ -437,17 +437,17 @@
       "latestVersion": "v20231117"
     },
     "popularity": {
-      "totalRepos": 81809,
-      "totalStars": 115079
+      "totalRepos": 81860,
+      "totalStars": 115095
     },
     "momentum": {
-      "newReposLast30Days": 6653,
+      "newReposLast30Days": 6475,
       "topStarredNewRepo": {
         "name": "saadkamal/opensky",
-        "stars": 5624
+        "stars": 5762
       }
     },
-    "lastUpdated": "2026-12-18T21:51:57.761Z",
+    "lastUpdated": "2026-12-19T04:26:25.002Z",
     "contributors": [
       {
         "login": "jongwook",
@@ -484,17 +484,17 @@
       "latestVersion": "v0.12.14"
     },
     "popularity": {
-      "totalRepos": 7564,
-      "totalStars": 53294
+      "totalRepos": 7565,
+      "totalStars": 53297
     },
     "momentum": {
-      "newReposLast30Days": 334,
+      "newReposLast30Days": 328,
       "topStarredNewRepo": {
         "name": "Edumxdesign/openai_realtime_client",
         "stars": 23
       }
     },
-    "lastUpdated": "2026-12-18T21:52:04.532Z",
+    "lastUpdated": "2026-12-19T04:26:31.692Z",
     "contributors": [
       {
         "login": "jerryjliu",
@@ -531,17 +531,17 @@
       "latestVersion": "v1.17.0"
     },
     "popularity": {
-      "totalRepos": 28143,
-      "totalStars": 21861
+      "totalRepos": 28174,
+      "totalStars": 21858
     },
     "momentum": {
-      "newReposLast30Days": 3614,
+      "newReposLast30Days": 3532,
       "topStarredNewRepo": {
         "name": "suyash-singh101/fast-dpdfnet",
         "stars": 753
       }
     },
-    "lastUpdated": "2026-12-18T21:52:11.007Z",
+    "lastUpdated": "2026-12-19T04:26:37.898Z",
     "contributors": [
       {
         "login": "danking",
