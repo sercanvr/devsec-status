@@ -14,17 +14,17 @@
       "latestVersion": "master"
     },
     "popularity": {
-      "totalRepos": 32621,
-      "totalStars": 257308
+      "totalRepos": 32637,
+      "totalStars": 257330
     },
     "momentum": {
-      "newReposLast30Days": 1680,
+      "newReposLast30Days": 1653,
       "topStarredNewRepo": {
         "name": "nvdriver/nvdriver",
-        "stars": 9577
+        "stars": 9613
       }
     },
-    "lastUpdated": "2026-12-19T21:08:12.254Z",
+    "lastUpdated": "2026-12-20T04:08:52.866Z",
     "contributors": [
       {
         "login": "torvalds",
@@ -49,17 +49,17 @@
       "latestVersion": "master"
     },
     "popularity": {
-      "totalRepos": 34297,
-      "totalStars": 27221
+      "totalRepos": 34311,
+      "totalStars": 27231
     },
     "momentum": {
-      "newReposLast30Days": 1490,
+      "newReposLast30Days": 1470,
       "topStarredNewRepo": {
         "name": "trycarlos/carlos",
-        "stars": 370
+        "stars": 371
       }
     },
-    "lastUpdated": "2026-12-19T21:08:18.477Z",
+    "lastUpdated": "2026-12-20T04:08:59.010Z",
     "contributors": [
       {
         "login": "NixOS",
@@ -85,16 +85,16 @@
     },
     "popularity": {
       "totalRepos": 552,
-      "totalStars": 11735
+      "totalStars": 11738
     },
     "momentum": {
-      "newReposLast30Days": 52,
+      "newReposLast30Days": 48,
       "topStarredNewRepo": {
         "name": "Hanhan758/talosbrain",
         "stars": 7
       }
     },
-    "lastUpdated": "2026-12-19T21:08:24.954Z",
+    "lastUpdated": "2026-12-20T04:09:05.407Z",
     "contributors": [
       {
         "login": "siderolabs",
@@ -123,13 +123,13 @@
       "totalStars": 9719
     },
     "momentum": {
-      "newReposLast30Days": 6,
+      "newReposLast30Days": 5,
       "topStarredNewRepo": {
         "name": "gersoncarneiro/descomplicando-bottlerocket",
         "stars": 1
       }
     },
-    "lastUpdated": "2026-12-19T21:08:30.764Z",
+    "lastUpdated": "2026-12-20T04:09:11.252Z",
     "contributors": [
       {
         "login": "bottlerocket-os",
@@ -154,17 +154,17 @@
       "latestVersion": "main"
     },
     "popularity": {
-      "totalRepos": 1799,
+      "totalRepos": 1802,
       "totalStars": 9503
     },
     "momentum": {
-      "newReposLast30Days": 235,
+      "newReposLast30Days": 227,
       "topStarredNewRepo": {
         "name": "soullegacyvn-ux/Master-Keyboard",
         "stars": 12
       }
     },
-    "lastUpdated": "2026-12-19T21:08:36.889Z",
+    "lastUpdated": "2026-12-20T04:09:17.493Z",
     "contributors": [
       {
         "login": "ublue-os",
@@ -190,16 +190,16 @@
     },
     "popularity": {
       "totalRepos": 369,
-      "totalStars": 6514
+      "totalStars": 6513
     },
     "momentum": {
-      "newReposLast30Days": 20,
+      "newReposLast30Days": 18,
       "topStarredNewRepo": {
         "name": "cnkpjob/file-browser",
         "stars": 1
       }
     },
-    "lastUpdated": "2026-12-19T21:08:43.186Z",
+    "lastUpdated": "2026-12-20T04:09:23.647Z",
     "contributors": [
       {
         "login": "MichaIng",
@@ -234,7 +234,7 @@
         "stars": 0
       }
     },
-    "lastUpdated": "2026-12-19T21:08:48.825Z",
+    "lastUpdated": "2026-12-20T04:09:29.372Z",
     "contributors": [
       {
         "login": "rancher",
@@ -259,17 +259,17 @@
       "latestVersion": "master"
     },
     "popularity": {
-      "totalRepos": 1647,
+      "totalRepos": 1649,
       "totalStars": 3543
     },
     "momentum": {
-      "newReposLast30Days": 129,
+      "newReposLast30Days": 126,
       "topStarredNewRepo": {
         "name": "dmdutra/void-scout",
         "stars": 14
       }
     },
-    "lastUpdated": "2026-12-19T21:08:55.143Z",
+    "lastUpdated": "2026-12-20T04:09:35.481Z",
     "contributors": [
       {
         "login": "void-linux",
@@ -304,7 +304,7 @@
         "stars": 0
       }
     },
-    "lastUpdated": "2026-12-19T21:09:01.435Z",
+    "lastUpdated": "2026-12-20T04:09:41.747Z",
     "contributors": [
       {
         "login": "batocera-linux",
@@ -339,7 +339,7 @@
         "stars": 11
       }
     },
-    "lastUpdated": "2026-12-19T21:09:08.082Z",
+    "lastUpdated": "2026-12-20T04:09:48.267Z",
     "contributors": [
       {
         "login": "gentoo",
@@ -365,7 +365,7 @@
     },
     "popularity": {
       "totalRepos": 40,
-      "totalStars": 2016
+      "totalStars": 2015
     },
     "momentum": {
       "newReposLast30Days": 1,
@@ -374,7 +374,7 @@
         "stars": 0
       }
     },
-    "lastUpdated": "2026-12-19T21:09:14.020Z",
+    "lastUpdated": "2026-12-20T04:09:54.055Z",
     "contributors": [
       {
         "login": "ChimeraOS",
@@ -400,7 +400,7 @@
     },
     "popularity": {
       "totalRepos": 405,
-      "totalStars": 1326
+      "totalStars": 1327
     },
     "momentum": {
       "newReposLast30Days": 11,
@@ -409,7 +409,7 @@
         "stars": 0
       }
     },
-    "lastUpdated": "2026-12-19T21:09:20.045Z",
+    "lastUpdated": "2026-12-20T04:09:59.976Z",
     "contributors": [
       {
         "login": "flatcar",
