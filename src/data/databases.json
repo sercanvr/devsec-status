@@ -14,17 +14,17 @@
       "latestVersion": "v2.48.0"
     },
     "popularity": {
-      "totalRepos": 158783,
-      "totalStars": 116246
+      "totalRepos": 158867,
+      "totalStars": 116263
     },
     "momentum": {
-      "newReposLast30Days": 13092,
+      "newReposLast30Days": 12712,
       "topStarredNewRepo": {
         "name": "htsecurity/movil-abuelos",
         "stars": 226
       }
     },
-    "lastUpdated": "2026-12-23T23:42:32.701Z",
+    "lastUpdated": "2026-12-24T05:17:44.882Z",
     "contributors": [
       {
         "login": "supabase",
@@ -49,17 +49,17 @@
       "latestVersion": "v8.17.0"
     },
     "popularity": {
-      "totalRepos": 61885,
-      "totalStars": 79547
+      "totalRepos": 61887,
+      "totalStars": 79555
     },
     "momentum": {
-      "newReposLast30Days": 643,
+      "newReposLast30Days": 611,
       "topStarredNewRepo": {
         "name": "huangzw9527/evk-sre-lab",
-        "stars": 180
+        "stars": 182
       }
     },
-    "lastUpdated": "2026-12-23T23:42:39.227Z",
+    "lastUpdated": "2026-12-24T05:17:51.111Z",
     "contributors": [
       {
         "login": "elastic",
@@ -84,17 +84,17 @@
       "latestVersion": "v7.4.2"
     },
     "popularity": {
-      "totalRepos": 259925,
-      "totalStars": 78005
+      "totalRepos": 259979,
+      "totalStars": 78012
     },
     "momentum": {
-      "newReposLast30Days": 8569,
+      "newReposLast30Days": 8300,
       "topStarredNewRepo": {
         "name": "pixeldev52/redis-vector",
-        "stars": 69
+        "stars": 97
       }
     },
-    "lastUpdated": "2026-12-23T23:42:45.847Z",
+    "lastUpdated": "2026-12-24T05:17:57.228Z",
     "contributors": [
       {
         "login": "redis",
@@ -119,17 +119,17 @@
       "latestVersion": "v8.0.0"
     },
     "popularity": {
-      "totalRepos": 658708,
-      "totalStars": 28768
+      "totalRepos": 658767,
+      "totalStars": 28811
     },
     "momentum": {
-      "newReposLast30Days": 12241,
+      "newReposLast30Days": 11905,
       "topStarredNewRepo": {
         "name": "Ralphfernandes2546/navicat-for-mongodb-17",
-        "stars": 236
+        "stars": 264
       }
     },
-    "lastUpdated": "2026-12-23T23:42:52.346Z",
+    "lastUpdated": "2026-12-24T05:18:03.494Z",
     "contributors": [
       {
         "login": "mongodb",
@@ -154,17 +154,17 @@
       "latestVersion": "v17.2"
     },
     "popularity": {
-      "totalRepos": 512218,
-      "totalStars": 23322
+      "totalRepos": 512393,
+      "totalStars": 23323
     },
     "momentum": {
-      "newReposLast30Days": 38778,
+      "newReposLast30Days": 37746,
       "topStarredNewRepo": {
         "name": "motease/tibridge-ce",
         "stars": 442
       }
     },
-    "lastUpdated": "2026-12-23T23:42:58.736Z",
+    "lastUpdated": "2026-12-24T05:18:09.881Z",
     "contributors": [
       {
         "login": "postgres",
@@ -189,17 +189,17 @@
       "latestVersion": "v5.26.0"
     },
     "popularity": {
-      "totalRepos": 36110,
+      "totalRepos": 36117,
       "totalStars": 17620
     },
     "momentum": {
-      "newReposLast30Days": 1319,
+      "newReposLast30Days": 1269,
       "topStarredNewRepo": {
         "name": "KrisWuli006/k-graph-saas",
-        "stars": 949
+        "stars": 950
       }
     },
-    "lastUpdated": "2026-12-23T23:43:05.020Z",
+    "lastUpdated": "2026-12-24T05:18:16.257Z",
     "contributors": [
       {
         "login": "neo4j",
@@ -224,17 +224,17 @@
       "latestVersion": "v9.2.0"
     },
     "popularity": {
-      "totalRepos": 850677,
+      "totalRepos": 850826,
       "totalStars": 12556
     },
     "momentum": {
-      "newReposLast30Days": 29486,
+      "newReposLast30Days": 28638,
       "topStarredNewRepo": {
-        "name": "freedns-my/freedns",
-        "stars": 2299
+        "name": "motease/tibridge-ce",
+        "stars": 442
       }
     },
-    "lastUpdated": "2026-12-23T23:43:11.607Z",
+    "lastUpdated": "2026-12-24T05:18:22.774Z",
     "contributors": [
       {
         "login": "mysql",
@@ -259,17 +259,17 @@
       "latestVersion": "v3.48.0"
     },
     "popularity": {
-      "totalRepos": 354755,
-      "totalStars": 11442
+      "totalRepos": 355077,
+      "totalStars": 11443
     },
     "momentum": {
-      "newReposLast30Days": 37875,
+      "newReposLast30Days": 36947,
       "topStarredNewRepo": {
         "name": "StanislavV01/pdfctx",
-        "stars": 1191
+        "stars": 1205
       }
     },
-    "lastUpdated": "2026-12-23T23:43:18.037Z",
+    "lastUpdated": "2026-12-24T05:18:29.046Z",
     "contributors": [
       {
         "login": "sqlite",
@@ -298,13 +298,13 @@
       "totalStars": 10203
     },
     "momentum": {
-      "newReposLast30Days": 55,
+      "newReposLast30Days": 54,
       "topStarredNewRepo": {
         "name": "alrezamini/cassandra-timeseries-pipeline",
         "stars": 1
       }
     },
-    "lastUpdated": "2026-12-23T23:43:24.811Z",
+    "lastUpdated": "2026-12-24T05:18:35.548Z",
     "contributors": [
       {
         "login": "apache",
@@ -329,17 +329,17 @@
       "latestVersion": "v11.7.2"
     },
     "popularity": {
-      "totalRepos": 30959,
+      "totalRepos": 30968,
       "totalStars": 8846
     },
     "momentum": {
-      "newReposLast30Days": 1771,
+      "newReposLast30Days": 1710,
       "topStarredNewRepo": {
         "name": "umeshyakovlev/devart-dbforge-studio-mysql-10",
-        "stars": 240
+        "stars": 270
       }
     },
-    "lastUpdated": "2026-12-23T23:43:31.351Z",
+    "lastUpdated": "2026-12-24T05:18:42.008Z",
     "contributors": [
       {
         "login": "MariaDB",
@@ -364,17 +364,17 @@
       "latestVersion": "v24.12"
     },
     "popularity": {
-      "totalRepos": 12173,
-      "totalStars": 51733
+      "totalRepos": 12175,
+      "totalStars": 51740
     },
     "momentum": {
-      "newReposLast30Days": 692,
+      "newReposLast30Days": 668,
       "topStarredNewRepo": {
         "name": "contrastdata/lakeserve",
         "stars": 172
       }
     },
-    "lastUpdated": "2026-12-23T23:43:37.883Z",
+    "lastUpdated": "2026-12-24T05:18:48.268Z",
     "contributors": [
       {
         "login": "alexey-milovidov",
@@ -411,17 +411,17 @@
       "latestVersion": "v3.9.0"
     },
     "popularity": {
-      "totalRepos": 20399,
-      "totalStars": 34429
+      "totalRepos": 20400,
+      "totalStars": 34486
     },
     "momentum": {
-      "newReposLast30Days": 790,
+      "newReposLast30Days": 754,
       "topStarredNewRepo": {
         "name": "metricool/mautic-kafka-email-events",
         "stars": 84
       }
     },
-    "lastUpdated": "2026-12-23T23:43:44.723Z",
+    "lastUpdated": "2026-12-24T05:18:54.720Z",
     "contributors": [
       {
         "login": "ijuma",
@@ -458,17 +458,17 @@
       "latestVersion": "v24.3"
     },
     "popularity": {
-      "totalRepos": 2874,
-      "totalStars": 32743
+      "totalRepos": 2873,
+      "totalStars": 32744
     },
     "momentum": {
-      "newReposLast30Days": 65,
+      "newReposLast30Days": 58,
       "topStarredNewRepo": {
         "name": "roachsharath/crdb-migration-console",
         "stars": 2
       }
     },
-    "lastUpdated": "2026-12-23T23:43:51.736Z",
+    "lastUpdated": "2026-12-24T05:19:01.057Z",
     "contributors": [
       {
         "login": "petermattis",
@@ -505,17 +505,17 @@
       "latestVersion": "v1.12.5"
     },
     "popularity": {
-      "totalRepos": 17276,
-      "totalStars": 36161
+      "totalRepos": 17281,
+      "totalStars": 36168
     },
     "momentum": {
-      "newReposLast30Days": 1569,
+      "newReposLast30Days": 1527,
       "topStarredNewRepo": {
         "name": "manas95826/partner-matchmaker",
         "stars": 196
       }
     },
-    "lastUpdated": "2026-12-23T23:43:58.115Z",
+    "lastUpdated": "2026-12-24T05:19:07.546Z",
     "contributors": [
       {
         "login": "generall",
@@ -552,17 +552,17 @@
       "latestVersion": "v1.28.2"
     },
     "popularity": {
-      "totalRepos": 2286,
+      "totalRepos": 2287,
       "totalStars": 17013
     },
     "momentum": {
-      "newReposLast30Days": 41,
+      "newReposLast30Days": 40,
       "topStarredNewRepo": {
         "name": "Hemantdong9179/weaviate",
-        "stars": 63
+        "stars": 96
       }
     },
-    "lastUpdated": "2026-12-23T23:44:04.778Z",
+    "lastUpdated": "2026-12-24T05:19:14.145Z",
     "contributors": [
       {
         "login": "bobvanluijt",
