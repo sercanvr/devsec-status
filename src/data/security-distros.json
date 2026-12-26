@@ -15,7 +15,7 @@
     },
     "popularity": {
       "totalRepos": 29,
-      "totalStars": 7857
+      "totalStars": 7855
     },
     "momentum": {
       "newReposLast30Days": 0,
@@ -24,7 +24,7 @@
         "stars": 1
       }
     },
-    "lastUpdated": "2026-12-25T22:44:54.453Z",
+    "lastUpdated": "2026-12-26T05:08:20.334Z",
     "contributors": [
       {
         "login": "mandiant",
@@ -49,17 +49,17 @@
       "latestVersion": "master"
     },
     "popularity": {
-      "totalRepos": 283,
-      "totalStars": 5826
+      "totalRepos": 285,
+      "totalStars": 5827
     },
     "momentum": {
-      "newReposLast30Days": 16,
+      "newReposLast30Days": 18,
       "topStarredNewRepo": {
         "name": "m4ckDev/Metasploit-Ev3rything",
         "stars": 1
       }
     },
-    "lastUpdated": "2026-12-25T22:45:00.907Z",
+    "lastUpdated": "2026-12-26T05:08:26.749Z",
     "contributors": [
       {
         "login": "rapid7",
@@ -85,16 +85,16 @@
     },
     "popularity": {
       "totalRepos": 745,
-      "totalStars": 5079
+      "totalStars": 5080
     },
     "momentum": {
-      "newReposLast30Days": 25,
+      "newReposLast30Days": 24,
       "topStarredNewRepo": {
         "name": "CustomGPTer/onionzpro",
         "stars": 2
       }
     },
-    "lastUpdated": "2026-12-25T22:45:07.428Z",
+    "lastUpdated": "2026-12-26T05:08:33.055Z",
     "contributors": [
       {
         "login": "Security-Onion-Solutions",
@@ -129,7 +129,7 @@
         "stars": 0
       }
     },
-    "lastUpdated": "2026-12-25T22:45:13.068Z",
+    "lastUpdated": "2026-12-26T05:08:38.486Z",
     "contributors": [
       {
         "login": "Cyb3rWard0g",
@@ -154,17 +154,17 @@
       "latestVersion": "master"
     },
     "popularity": {
-      "totalRepos": 518,
+      "totalRepos": 519,
       "totalStars": 3619
     },
     "momentum": {
-      "newReposLast30Days": 40,
+      "newReposLast30Days": 41,
       "topStarredNewRepo": {
         "name": "xfhg/vulnops-black",
         "stars": 3
       }
     },
-    "lastUpdated": "2026-12-25T22:45:19.506Z",
+    "lastUpdated": "2026-12-26T05:08:44.886Z",
     "contributors": [
       {
         "login": "BlackArch",
@@ -190,7 +190,7 @@
     },
     "popularity": {
       "totalRepos": 121,
-      "totalStars": 3192
+      "totalStars": 3193
     },
     "momentum": {
       "newReposLast30Days": 5,
@@ -199,7 +199,7 @@
         "stars": 0
       }
     },
-    "lastUpdated": "2026-12-25T22:45:25.554Z",
+    "lastUpdated": "2026-12-26T05:08:50.977Z",
     "contributors": [
       {
         "login": "ThePorgs",
@@ -225,7 +225,7 @@
     },
     "popularity": {
       "totalRepos": 82,
-      "totalStars": 413
+      "totalStars": 412
     },
     "momentum": {
       "newReposLast30Days": 3,
@@ -234,7 +234,7 @@
         "stars": 0
       }
     },
-    "lastUpdated": "2026-12-25T22:45:31.629Z",
+    "lastUpdated": "2026-12-26T05:08:57.193Z",
     "contributors": [
       {
         "login": "teamdfir",
@@ -259,17 +259,17 @@
       "latestVersion": "main"
     },
     "popularity": {
-      "totalRepos": 161,
+      "totalRepos": 162,
       "totalStars": 267
     },
     "momentum": {
       "newReposLast30Days": 4,
       "topStarredNewRepo": {
-        "name": "Zeus-animi/athena-500m",
-        "stars": 2
+        "name": "Padrosum/AthenaOs",
+        "stars": 0
       }
     },
-    "lastUpdated": "2026-12-25T22:45:37.919Z",
+    "lastUpdated": "2026-12-26T05:09:03.444Z",
     "contributors": [
       {
         "login": "Athena-OS",
