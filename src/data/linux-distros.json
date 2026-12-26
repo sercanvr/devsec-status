@@ -14,17 +14,17 @@
       "latestVersion": "master"
     },
     "popularity": {
-      "totalRepos": 33069,
-      "totalStars": 257882
+      "totalRepos": 33090,
+      "totalStars": 257936
     },
     "momentum": {
-      "newReposLast30Days": 1779,
+      "newReposLast30Days": 1801,
       "topStarredNewRepo": {
         "name": "nvdriver/nvdriver",
-        "stars": 10405
+        "stars": 10433
       }
     },
-    "lastUpdated": "2026-12-26T05:07:06.860Z",
+    "lastUpdated": "2026-12-26T12:46:29.704Z",
     "contributors": [
       {
         "login": "torvalds",
@@ -49,17 +49,17 @@
       "latestVersion": "master"
     },
     "popularity": {
-      "totalRepos": 34606,
-      "totalStars": 27379
+      "totalRepos": 34620,
+      "totalStars": 27384
     },
     "momentum": {
-      "newReposLast30Days": 1546,
+      "newReposLast30Days": 1564,
       "topStarredNewRepo": {
         "name": "colonelpanic8/freefall",
-        "stars": 396
+        "stars": 398
       }
     },
-    "lastUpdated": "2026-12-26T05:07:13.034Z",
+    "lastUpdated": "2026-12-26T12:46:35.939Z",
     "contributors": [
       {
         "login": "NixOS",
@@ -84,17 +84,17 @@
       "latestVersion": "main"
     },
     "popularity": {
-      "totalRepos": 568,
-      "totalStars": 11785
+      "totalRepos": 570,
+      "totalStars": 11786
     },
     "momentum": {
-      "newReposLast30Days": 51,
+      "newReposLast30Days": 52,
       "topStarredNewRepo": {
         "name": "Hanhan758/talosbrain",
-        "stars": 12
+        "stars": 13
       }
     },
-    "lastUpdated": "2026-12-26T05:07:19.667Z",
+    "lastUpdated": "2026-12-26T12:46:42.257Z",
     "contributors": [
       {
         "login": "siderolabs",
@@ -129,7 +129,7 @@
         "stars": 1
       }
     },
-    "lastUpdated": "2026-12-26T05:07:25.540Z",
+    "lastUpdated": "2026-12-26T12:46:48.168Z",
     "contributors": [
       {
         "login": "bottlerocket-os",
@@ -154,17 +154,17 @@
       "latestVersion": "main"
     },
     "popularity": {
-      "totalRepos": 1892,
-      "totalStars": 9534
+      "totalRepos": 1893,
+      "totalStars": 9536
     },
     "momentum": {
-      "newReposLast30Days": 277,
+      "newReposLast30Days": 278,
       "topStarredNewRepo": {
         "name": "loxivit/pocket-monitor",
         "stars": 18
       }
     },
-    "lastUpdated": "2026-12-26T05:07:31.770Z",
+    "lastUpdated": "2026-12-26T12:46:54.168Z",
     "contributors": [
       {
         "login": "ublue-os",
@@ -190,7 +190,7 @@
     },
     "popularity": {
       "totalRepos": 373,
-      "totalStars": 6526
+      "totalStars": 6527
     },
     "momentum": {
       "newReposLast30Days": 16,
@@ -199,7 +199,7 @@
         "stars": 1
       }
     },
-    "lastUpdated": "2026-12-26T05:07:37.840Z",
+    "lastUpdated": "2026-12-26T12:47:00.227Z",
     "contributors": [
       {
         "login": "MichaIng",
@@ -234,7 +234,7 @@
         "stars": 0
       }
     },
-    "lastUpdated": "2026-12-26T05:07:43.697Z",
+    "lastUpdated": "2026-12-26T12:47:06.256Z",
     "contributors": [
       {
         "login": "rancher",
@@ -259,17 +259,17 @@
       "latestVersion": "master"
     },
     "popularity": {
-      "totalRepos": 1677,
-      "totalStars": 3546
+      "totalRepos": 1679,
+      "totalStars": 3545
     },
     "momentum": {
-      "newReposLast30Days": 134,
+      "newReposLast30Days": 136,
       "topStarredNewRepo": {
         "name": "eastcore90/void-editor",
-        "stars": 283
+        "stars": 328
       }
     },
-    "lastUpdated": "2026-12-26T05:07:50.082Z",
+    "lastUpdated": "2026-12-26T12:47:12.436Z",
     "contributors": [
       {
         "login": "void-linux",
@@ -295,7 +295,7 @@
     },
     "popularity": {
       "totalRepos": 100,
-      "totalStars": 3357
+      "totalStars": 3360
     },
     "momentum": {
       "newReposLast30Days": 11,
@@ -304,7 +304,7 @@
         "stars": 2
       }
     },
-    "lastUpdated": "2026-12-26T05:07:56.245Z",
+    "lastUpdated": "2026-12-26T12:47:18.521Z",
     "contributors": [
       {
         "login": "batocera-linux",
@@ -329,17 +329,17 @@
       "latestVersion": "master"
     },
     "popularity": {
-      "totalRepos": 1317,
+      "totalRepos": 1318,
       "totalStars": 2515
     },
     "momentum": {
-      "newReposLast30Days": 46,
+      "newReposLast30Days": 51,
       "topStarredNewRepo": {
         "name": "firesand/Gentoo-EAC-v2-Fortnite",
         "stars": 11
       }
     },
-    "lastUpdated": "2026-12-26T05:08:02.651Z",
+    "lastUpdated": "2026-12-26T12:47:24.935Z",
     "contributors": [
       {
         "login": "gentoo",
@@ -374,7 +374,7 @@
         "stars": 0
       }
     },
-    "lastUpdated": "2026-12-26T05:08:08.497Z",
+    "lastUpdated": "2026-12-26T12:47:30.829Z",
     "contributors": [
       {
         "login": "ChimeraOS",
@@ -409,7 +409,7 @@
         "stars": 0
       }
     },
-    "lastUpdated": "2026-12-26T05:08:14.547Z",
+    "lastUpdated": "2026-12-26T12:47:36.706Z",
     "contributors": [
       {
         "login": "flatcar",
