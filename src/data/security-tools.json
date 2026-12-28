@@ -13,17 +13,17 @@
       "latestVersion": "v11.3"
     },
     "popularity": {
-      "totalRepos": 4833,
-      "totalStars": 104188
+      "totalRepos": 4838,
+      "totalStars": 104223
     },
     "momentum": {
-      "newReposLast30Days": 484,
+      "newReposLast30Days": 489,
       "topStarredNewRepo": {
         "name": "dedimendoza/nsa-ghidra",
-        "stars": 628
+        "stars": 643
       }
     },
-    "lastUpdated": "2026-12-28T05:15:04.425Z",
+    "lastUpdated": "2026-12-28T15:53:22.946Z",
     "contributors": [
       {
         "login": "NationalSecurityAgency",
@@ -47,17 +47,17 @@
       "latestVersion": "v6.4.45"
     },
     "popularity": {
-      "totalRepos": 1045,
-      "totalStars": 39917
+      "totalRepos": 1044,
+      "totalStars": 39924
     },
     "momentum": {
-      "newReposLast30Days": 19,
+      "newReposLast30Days": 18,
       "topStarredNewRepo": {
         "name": "cumakurt/Metasploit-Framework-Turkce-kitap",
         "stars": 2
       }
     },
-    "lastUpdated": "2026-12-28T05:15:10.543Z",
+    "lastUpdated": "2026-12-28T15:53:29.308Z",
     "contributors": [
       {
         "login": "rapid7",
@@ -81,8 +81,8 @@
       "latestVersion": "v1.9"
     },
     "popularity": {
-      "totalRepos": 2641,
-      "totalStars": 39353
+      "totalRepos": 2639,
+      "totalStars": 39363
     },
     "momentum": {
       "newReposLast30Days": 60,
@@ -91,7 +91,7 @@
         "stars": 12
       }
     },
-    "lastUpdated": "2026-12-28T05:15:17.085Z",
+    "lastUpdated": "2026-12-28T15:53:36.287Z",
     "contributors": [
       {
         "login": "sqlmapproject",
@@ -115,17 +115,17 @@
       "latestVersion": "v0.59.0"
     },
     "popularity": {
-      "totalRepos": 8296,
-      "totalStars": 41447
+      "totalRepos": 8313,
+      "totalStars": 41455
     },
     "momentum": {
-      "newReposLast30Days": 917,
+      "newReposLast30Days": 932,
       "topStarredNewRepo": {
         "name": "AT1URI/Gitops-OTel-chaos-platform",
-        "stars": 58
+        "stars": 57
       }
     },
-    "lastUpdated": "2026-12-28T05:15:23.597Z",
+    "lastUpdated": "2026-12-28T15:53:42.902Z",
     "contributors": [
       {
         "login": "aquasecurity",
@@ -149,17 +149,17 @@
       "latestVersion": "v3.3.8"
     },
     "popularity": {
-      "totalRepos": 6454,
-      "totalStars": 34066
+      "totalRepos": 6460,
+      "totalStars": 34078
     },
     "momentum": {
-      "newReposLast30Days": 268,
+      "newReposLast30Days": 275,
       "topStarredNewRepo": {
         "name": "HACKER2025998/cvedeck",
-        "stars": 557
+        "stars": 558
       }
     },
-    "lastUpdated": "2026-12-28T05:15:30.231Z",
+    "lastUpdated": "2026-12-28T15:53:49.511Z",
     "contributors": [
       {
         "login": "projectdiscovery",
@@ -183,8 +183,8 @@
       "latestVersion": "v6.2.6"
     },
     "popularity": {
-      "totalRepos": 2475,
-      "totalStars": 27626
+      "totalRepos": 2474,
+      "totalStars": 27633
     },
     "momentum": {
       "newReposLast30Days": 60,
@@ -193,7 +193,7 @@
         "stars": 4
       }
     },
-    "lastUpdated": "2026-12-28T05:15:36.932Z",
+    "lastUpdated": "2026-12-28T15:53:56.245Z",
     "contributors": [
       {
         "login": "hashcat",
@@ -217,17 +217,17 @@
       "latestVersion": "v3.88.0"
     },
     "popularity": {
-      "totalRepos": 660,
-      "totalStars": 30390
+      "totalRepos": 661,
+      "totalStars": 30397
     },
     "momentum": {
-      "newReposLast30Days": 28,
+      "newReposLast30Days": 29,
       "topStarredNewRepo": {
         "name": "louisgit2003/fs-trufflehog",
         "stars": 2
       }
     },
-    "lastUpdated": "2026-12-28T05:15:43.634Z",
+    "lastUpdated": "2026-12-28T15:54:03.002Z",
     "contributors": [
       {
         "login": "trufflesecurity",
@@ -252,7 +252,7 @@
     },
     "popularity": {
       "totalRepos": 11,
-      "totalStars": 16586
+      "totalStars": 16590
     },
     "momentum": {
       "newReposLast30Days": 0,
@@ -261,7 +261,7 @@
         "stars": 620
       }
     },
-    "lastUpdated": "2026-12-28T05:15:49.133Z",
+    "lastUpdated": "2026-12-28T15:54:08.327Z",
     "contributors": [
       {
         "login": "zaproxy",
@@ -285,17 +285,17 @@
       "latestVersion": "v7.95"
     },
     "popularity": {
-      "totalRepos": 23659,
-      "totalStars": 14383
+      "totalRepos": 23682,
+      "totalStars": 14390
     },
     "momentum": {
-      "newReposLast30Days": 1010,
+      "newReposLast30Days": 1032,
       "topStarredNewRepo": {
         "name": "joshuavanderpoll/CVE-2026-124827",
         "stars": 32
       }
     },
-    "lastUpdated": "2026-12-28T05:15:55.709Z",
+    "lastUpdated": "2026-12-28T15:54:14.746Z",
     "contributors": [
       {
         "login": "nmap",
@@ -320,7 +320,7 @@
     },
     "popularity": {
       "totalRepos": 1394,
-      "totalStars": 14091
+      "totalStars": 14092
     },
     "momentum": {
       "newReposLast30Days": 46,
@@ -329,7 +329,7 @@
         "stars": 2
       }
     },
-    "lastUpdated": "2026-12-28T05:16:02.520Z",
+    "lastUpdated": "2026-12-28T15:54:21.711Z",
     "contributors": [
       {
         "login": "openwall",
@@ -353,17 +353,17 @@
       "latestVersion": "v4.4.4"
     },
     "popularity": {
-      "totalRepos": 19362,
-      "totalStars": 10719
+      "totalRepos": 19383,
+      "totalStars": 10732
     },
     "momentum": {
-      "newReposLast30Days": 1115,
+      "newReposLast30Days": 1138,
       "topStarredNewRepo": {
         "name": "justxor/kali-linux-course-2027",
         "stars": 62
       }
     },
-    "lastUpdated": "2026-12-28T05:16:09.031Z",
+    "lastUpdated": "2026-12-28T15:54:28.461Z",
     "contributors": [
       {
         "login": "wireshark",
@@ -387,17 +387,17 @@
       "latestVersion": "v2.8.0"
     },
     "popularity": {
-      "totalRepos": 1143,
-      "totalStars": 4728
+      "totalRepos": 1146,
+      "totalStars": 4730
     },
     "momentum": {
-      "newReposLast30Days": 158,
+      "newReposLast30Days": 161,
       "topStarredNewRepo": {
         "name": "rommel193911-sudo/cmp30hx-unlocker",
-        "stars": 7
+        "stars": 10
       }
     },
-    "lastUpdated": "2026-12-28T05:16:15.666Z",
+    "lastUpdated": "2026-12-28T15:54:35.213Z",
     "contributors": [
       {
         "login": "volatilityfoundation",
@@ -422,17 +422,17 @@
       "latestVersion": "v1.7"
     },
     "popularity": {
-      "totalRepos": 918,
-      "totalStars": 8124
+      "totalRepos": 919,
+      "totalStars": 8126
     },
     "momentum": {
-      "newReposLast30Days": 28,
+      "newReposLast30Days": 29,
       "topStarredNewRepo": {
         "name": "N3kkoD4rk/KernelWifi",
         "stars": 5
       }
     },
-    "lastUpdated": "2026-12-28T05:16:22.138Z",
+    "lastUpdated": "2026-12-28T15:54:42.047Z",
     "contributors": [
       {
         "login": "misterx",
@@ -470,7 +470,7 @@
     },
     "popularity": {
       "totalRepos": 37,
-      "totalStars": 15685
+      "totalStars": 15686
     },
     "momentum": {
       "newReposLast30Days": 1,
@@ -479,7 +479,7 @@
         "stars": 0
       }
     },
-    "lastUpdated": "2026-12-28T05:16:28.105Z",
+    "lastUpdated": "2026-12-28T15:54:47.959Z",
     "contributors": [
       {
         "login": "caffix",
@@ -526,7 +526,7 @@
         "stars": 6
       }
     },
-    "lastUpdated": "2026-12-28T05:16:34.656Z",
+    "lastUpdated": "2026-12-28T15:54:54.698Z",
     "contributors": [
       {
         "login": "joohoi",
@@ -563,17 +563,17 @@
       "latestVersion": "v2.2.0"
     },
     "popularity": {
-      "totalRepos": 564,
-      "totalStars": 22060
+      "totalRepos": 565,
+      "totalStars": 22061
     },
     "momentum": {
-      "newReposLast30Days": 10,
+      "newReposLast30Days": 11,
       "topStarredNewRepo": {
         "name": "LZR602/mimikatz-VS2026-version",
         "stars": 0
       }
     },
-    "lastUpdated": "2026-12-28T05:16:40.696Z",
+    "lastUpdated": "2026-12-28T15:55:00.845Z",
     "contributors": [
       {
         "login": "gentilkiwi",
@@ -610,17 +610,17 @@
       "latestVersion": "v7.0.8"
     },
     "popularity": {
-      "totalRepos": 6867,
-      "totalStars": 7091
+      "totalRepos": 6884,
+      "totalStars": 7095
     },
     "momentum": {
-      "newReposLast30Days": 604,
+      "newReposLast30Days": 619,
       "topStarredNewRepo": {
         "name": "Ramitalab/ruta-ciberseguridad",
         "stars": 187
       }
     },
-    "lastUpdated": "2026-12-28T05:16:47.043Z",
+    "lastUpdated": "2026-12-28T15:55:07.298Z",
     "contributors": [
       {
         "login": "victorjulien",
@@ -657,17 +657,17 @@
       "latestVersion": "v3.7.0"
     },
     "popularity": {
-      "totalRepos": 748,
+      "totalRepos": 749,
       "totalStars": 5093
     },
     "momentum": {
-      "newReposLast30Days": 3,
+      "newReposLast30Days": 4,
       "topStarredNewRepo": {
-        "name": "shaban-raxa1/Ossec-Kibana-Pipeline",
+        "name": "Atomicorp/oum",
         "stars": 0
       }
     },
-    "lastUpdated": "2026-12-28T05:16:52.921Z",
+    "lastUpdated": "2026-12-28T15:55:13.222Z",
     "contributors": [
       {
         "login": "ddpbsd",
@@ -705,16 +705,16 @@
     },
     "popularity": {
       "totalRepos": 721,
-      "totalStars": 25744
+      "totalStars": 25747
     },
     "momentum": {
       "newReposLast30Days": 14,
       "topStarredNewRepo": {
         "name": "Eugenehenderson751/radare2",
-        "stars": 634
+        "stars": 652
       }
     },
-    "lastUpdated": "2026-12-28T05:16:58.940Z",
+    "lastUpdated": "2026-12-28T15:55:19.431Z",
     "contributors": [
       {
         "login": "trufae",
@@ -751,17 +751,17 @@
       "latestVersion": "v10.19.4"
     },
     "popularity": {
-      "totalRepos": 634,
-      "totalStars": 36891
+      "totalRepos": 635,
+      "totalStars": 36894
     },
     "momentum": {
-      "newReposLast30Days": 35,
+      "newReposLast30Days": 36,
       "topStarredNewRepo": {
         "name": "muyang520/MuProbe-Agent",
-        "stars": 245
+        "stars": 260
       }
     },
-    "lastUpdated": "2026-12-28T05:17:05.705Z",
+    "lastUpdated": "2026-12-28T15:55:26.340Z",
     "contributors": [
       {
         "login": "matt-c-gchq",
@@ -799,7 +799,7 @@
     },
     "popularity": {
       "totalRepos": 2330,
-      "totalStars": 12625
+      "totalStars": 12626
     },
     "momentum": {
       "newReposLast30Days": 49,
@@ -808,7 +808,7 @@
         "stars": 2
       }
     },
-    "lastUpdated": "2026-12-28T05:17:12.434Z",
+    "lastUpdated": "2026-12-28T15:55:33.309Z",
     "contributors": [
       {
         "login": "moloch--",
