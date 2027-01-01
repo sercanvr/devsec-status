@@ -14,17 +14,17 @@
       "latestVersion": "master"
     },
     "popularity": {
-      "totalRepos": 33570,
-      "totalStars": 258559
+      "totalRepos": 33578,
+      "totalStars": 258591
     },
     "momentum": {
-      "newReposLast30Days": 1997,
+      "newReposLast30Days": 1958,
       "topStarredNewRepo": {
         "name": "Aditya1404Sal/wasmdroid",
-        "stars": 2939
+        "stars": 2948
       }
     },
-    "lastUpdated": "2026-12-31T23:25:21.302Z",
+    "lastUpdated": "2027-01-01T05:56:11.676Z",
     "contributors": [
       {
         "login": "torvalds",
@@ -49,17 +49,17 @@
       "latestVersion": "master"
     },
     "popularity": {
-      "totalRepos": 34897,
-      "totalStars": 27482
+      "totalRepos": 34896,
+      "totalStars": 27485
     },
     "momentum": {
-      "newReposLast30Days": 1724,
+      "newReposLast30Days": 1673,
       "topStarredNewRepo": {
         "name": "colonelpanic8/freefall",
-        "stars": 468
+        "stars": 470
       }
     },
-    "lastUpdated": "2026-12-31T23:25:27.404Z",
+    "lastUpdated": "2027-01-01T05:56:17.920Z",
     "contributors": [
       {
         "login": "NixOS",
@@ -88,13 +88,13 @@
       "totalStars": 11815
     },
     "momentum": {
-      "newReposLast30Days": 50,
+      "newReposLast30Days": 47,
       "topStarredNewRepo": {
         "name": "Hanhan758/talosbrain",
         "stars": 13
       }
     },
-    "lastUpdated": "2026-12-31T23:25:33.867Z",
+    "lastUpdated": "2027-01-01T05:56:24.347Z",
     "contributors": [
       {
         "login": "siderolabs",
@@ -129,7 +129,7 @@
         "stars": 0
       }
     },
-    "lastUpdated": "2026-12-31T23:25:39.718Z",
+    "lastUpdated": "2027-01-01T05:56:30.112Z",
     "contributors": [
       {
         "login": "bottlerocket-os",
@@ -154,17 +154,17 @@
       "latestVersion": "main"
     },
     "popularity": {
-      "totalRepos": 1979,
+      "totalRepos": 1984,
       "totalStars": 9562
     },
     "momentum": {
-      "newReposLast30Days": 330,
+      "newReposLast30Days": 326,
       "topStarredNewRepo": {
         "name": "zaskadev/SteamPiP",
         "stars": 35
       }
     },
-    "lastUpdated": "2026-12-31T23:25:46.040Z",
+    "lastUpdated": "2027-01-01T05:56:36.360Z",
     "contributors": [
       {
         "login": "ublue-os",
@@ -199,7 +199,7 @@
         "stars": 1
       }
     },
-    "lastUpdated": "2026-12-31T23:25:52.150Z",
+    "lastUpdated": "2027-01-01T05:56:42.326Z",
     "contributors": [
       {
         "login": "MichaIng",
@@ -234,7 +234,7 @@
         "stars": 0
       }
     },
-    "lastUpdated": "2026-12-31T23:25:58.057Z",
+    "lastUpdated": "2027-01-01T05:56:48.254Z",
     "contributors": [
       {
         "login": "rancher",
@@ -263,13 +263,13 @@
       "totalStars": 3547
     },
     "momentum": {
-      "newReposLast30Days": 132,
+      "newReposLast30Days": 125,
       "topStarredNewRepo": {
         "name": "eastcore90/void-editor",
-        "stars": 589
+        "stars": 605
       }
     },
-    "lastUpdated": "2026-12-31T23:26:04.383Z",
+    "lastUpdated": "2027-01-01T05:56:54.721Z",
     "contributors": [
       {
         "login": "void-linux",
@@ -298,13 +298,13 @@
       "totalStars": 3368
     },
     "momentum": {
-      "newReposLast30Days": 13,
+      "newReposLast30Days": 11,
       "topStarredNewRepo": {
         "name": "varadig/PixelBeam",
         "stars": 2
       }
     },
-    "lastUpdated": "2026-12-31T23:26:10.777Z",
+    "lastUpdated": "2027-01-01T05:57:00.785Z",
     "contributors": [
       {
         "login": "batocera-linux",
@@ -329,7 +329,7 @@
       "latestVersion": "master"
     },
     "popularity": {
-      "totalRepos": 1327,
+      "totalRepos": 1328,
       "totalStars": 2518
     },
     "momentum": {
@@ -339,7 +339,7 @@
         "stars": 13
       }
     },
-    "lastUpdated": "2026-12-31T23:26:17.304Z",
+    "lastUpdated": "2027-01-01T05:57:07.117Z",
     "contributors": [
       {
         "login": "gentoo",
@@ -374,7 +374,7 @@
         "stars": 0
       }
     },
-    "lastUpdated": "2026-12-31T23:26:23.159Z",
+    "lastUpdated": "2027-01-01T05:57:12.995Z",
     "contributors": [
       {
         "login": "ChimeraOS",
@@ -409,7 +409,7 @@
         "stars": 0
       }
     },
-    "lastUpdated": "2026-12-31T23:26:29.069Z",
+    "lastUpdated": "2027-01-01T05:57:18.841Z",
     "contributors": [
       {
         "login": "flatcar",
