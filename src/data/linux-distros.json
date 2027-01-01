@@ -14,17 +14,17 @@
       "latestVersion": "master"
     },
     "popularity": {
-      "totalRepos": 33613,
-      "totalStars": 258630
+      "totalRepos": 33637,
+      "totalStars": 258649
     },
     "momentum": {
-      "newReposLast30Days": 1994,
+      "newReposLast30Days": 2017,
       "topStarredNewRepo": {
         "name": "Aditya1404Sal/wasmdroid",
-        "stars": 2966
+        "stars": 2986
       }
     },
-    "lastUpdated": "2027-01-01T14:50:22.595Z",
+    "lastUpdated": "2027-01-01T23:30:58.389Z",
     "contributors": [
       {
         "login": "torvalds",
@@ -49,17 +49,17 @@
       "latestVersion": "master"
     },
     "popularity": {
-      "totalRepos": 34916,
-      "totalStars": 27492
+      "totalRepos": 34938,
+      "totalStars": 27497
     },
     "momentum": {
-      "newReposLast30Days": 1693,
+      "newReposLast30Days": 1723,
       "topStarredNewRepo": {
         "name": "colonelpanic8/freefall",
-        "stars": 473
+        "stars": 478
       }
     },
-    "lastUpdated": "2027-01-01T14:50:28.836Z",
+    "lastUpdated": "2027-01-01T23:31:04.688Z",
     "contributors": [
       {
         "login": "NixOS",
@@ -85,7 +85,7 @@
     },
     "popularity": {
       "totalRepos": 578,
-      "totalStars": 11816
+      "totalStars": 11815
     },
     "momentum": {
       "newReposLast30Days": 47,
@@ -94,7 +94,7 @@
         "stars": 13
       }
     },
-    "lastUpdated": "2027-01-01T14:50:35.109Z",
+    "lastUpdated": "2027-01-01T23:31:11.262Z",
     "contributors": [
       {
         "login": "siderolabs",
@@ -129,7 +129,7 @@
         "stars": 0
       }
     },
-    "lastUpdated": "2027-01-01T14:50:40.983Z",
+    "lastUpdated": "2027-01-01T23:31:17.060Z",
     "contributors": [
       {
         "login": "bottlerocket-os",
@@ -154,17 +154,17 @@
       "latestVersion": "main"
     },
     "popularity": {
-      "totalRepos": 1986,
-      "totalStars": 9562
+      "totalRepos": 1992,
+      "totalStars": 9563
     },
     "momentum": {
-      "newReposLast30Days": 328,
+      "newReposLast30Days": 333,
       "topStarredNewRepo": {
         "name": "zaskadev/SteamPiP",
-        "stars": 35
+        "stars": 48
       }
     },
-    "lastUpdated": "2027-01-01T14:50:47.373Z",
+    "lastUpdated": "2027-01-01T23:31:24.218Z",
     "contributors": [
       {
         "login": "ublue-os",
@@ -189,17 +189,17 @@
       "latestVersion": "dev"
     },
     "popularity": {
-      "totalRepos": 375,
-      "totalStars": 6543
+      "totalRepos": 378,
+      "totalStars": 6545
     },
     "momentum": {
-      "newReposLast30Days": 13,
+      "newReposLast30Days": 15,
       "topStarredNewRepo": {
         "name": "team4kira/tailscale-nextcloud-dietpi-setup",
         "stars": 1
       }
     },
-    "lastUpdated": "2027-01-01T14:50:53.768Z",
+    "lastUpdated": "2027-01-01T23:31:30.380Z",
     "contributors": [
       {
         "login": "MichaIng",
@@ -234,7 +234,7 @@
         "stars": 0
       }
     },
-    "lastUpdated": "2027-01-01T14:50:59.573Z",
+    "lastUpdated": "2027-01-01T23:31:36.459Z",
     "contributors": [
       {
         "login": "rancher",
@@ -259,17 +259,17 @@
       "latestVersion": "master"
     },
     "popularity": {
-      "totalRepos": 1698,
-      "totalStars": 3548
+      "totalRepos": 1700,
+      "totalStars": 3549
     },
     "momentum": {
-      "newReposLast30Days": 125,
+      "newReposLast30Days": 127,
       "topStarredNewRepo": {
         "name": "eastcore90/void-editor",
-        "stars": 636
+        "stars": 683
       }
     },
-    "lastUpdated": "2027-01-01T14:51:06.061Z",
+    "lastUpdated": "2027-01-01T23:31:43.132Z",
     "contributors": [
       {
         "login": "void-linux",
@@ -295,7 +295,7 @@
     },
     "popularity": {
       "totalRepos": 103,
-      "totalStars": 3368
+      "totalStars": 3369
     },
     "momentum": {
       "newReposLast30Days": 11,
@@ -304,7 +304,7 @@
         "stars": 2
       }
     },
-    "lastUpdated": "2027-01-01T14:51:12.199Z",
+    "lastUpdated": "2027-01-01T23:31:49.263Z",
     "contributors": [
       {
         "login": "batocera-linux",
@@ -330,7 +330,7 @@
     },
     "popularity": {
       "totalRepos": 1328,
-      "totalStars": 2518
+      "totalStars": 2519
     },
     "momentum": {
       "newReposLast30Days": 57,
@@ -339,7 +339,7 @@
         "stars": 15
       }
     },
-    "lastUpdated": "2027-01-01T14:51:18.717Z",
+    "lastUpdated": "2027-01-01T23:31:55.677Z",
     "contributors": [
       {
         "login": "gentoo",
@@ -374,7 +374,7 @@
         "stars": 0
       }
     },
-    "lastUpdated": "2027-01-01T14:51:24.609Z",
+    "lastUpdated": "2027-01-01T23:32:01.549Z",
     "contributors": [
       {
         "login": "ChimeraOS",
@@ -400,7 +400,7 @@
     },
     "popularity": {
       "totalRepos": 406,
-      "totalStars": 1341
+      "totalStars": 1342
     },
     "momentum": {
       "newReposLast30Days": 6,
@@ -409,7 +409,7 @@
         "stars": 0
       }
     },
-    "lastUpdated": "2027-01-01T14:51:30.548Z",
+    "lastUpdated": "2027-01-01T23:32:07.367Z",
     "contributors": [
       {
         "login": "flatcar",
